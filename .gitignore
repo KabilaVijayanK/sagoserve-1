@@ -24,7 +24,6 @@ dist-ssr
 *.sw?
 
 # Large media files - prevents Git LFS errors
-*.mp4
 *.mov
 *.avi
 *.mkv
@@ -42,5 +41,4 @@ dist-ssr
 *.tar
 *.gz
 
-# Public folder with media
-public/
+
